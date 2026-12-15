@@ -3,7 +3,7 @@
 La presente es la documentación de la API Nodepop para la práctica del 2º Módulo del Bootcamp IV de KeepCoding.
 
 ## Instalación
-Instalación de las dependencias de la práctica en Express.
+Requisito: Node.js 20.19.0 o superior (mínimo de Mongoose y del driver de MongoDB). Para una instalación nueva, usa una versión LTS mantenida, como Node.js 24.
 
 Ir la carpeta **root** del proyecto y ejecutar: **_npm install_**
 
@@ -14,7 +14,7 @@ Y para arrancar el servidor ejecutar: **_npm start_**
 **NOTA:** `npm start` arranca con `node`, sin dependencias de desarrollo, de modo
 que funciona en un despliegue instalado con `npm install --omit=dev`. Para
 desarrollo con recarga automática está `npm run dev`, que usa `node --watch`
-(Node 18.11 o superior; ya no hace falta _nodemon_).
+(ya no hace falta _nodemon_).
 
 `npm run dev` arranca la app en un solo proceso, sin cluster (`bin/www
 --no-cluster`), y se reinicia al cambiar cualquier fichero que la app cargue.
@@ -317,7 +317,7 @@ así:
 
 ## Pruebas de filtros de anuncios
 
-Ejecuta `npm test` con Node.js 18 o superior. Las pruebas usan HTTP en loopback
+Ejecuta `npm test` con una versión de Node.js compatible con `engines.node`. Las pruebas usan HTTP en loopback
 y autenticación real, sustituyendo únicamente la consulta del modelo; no
 conectan a MongoDB ni inicializan datos. Los precios deben ser números decimales
 finitos completos; `limit` y `skip`, enteros seguros. Se rechazan parámetros
